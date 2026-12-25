@@ -4,11 +4,11 @@ Automated monitoring of DuckDB's extension ecosystem, tracking core and communit
 
 ## Latest Analysis
 
-**Last Updated:** 2026-12-24 13:54:43 UTC
+**Last Updated:** 2026-12-25 13:43:19 UTC
 
 [![Daily Report](https://img.shields.io/badge/Daily%20Report-Active-green)](./reports/latest.md)
 [![Extensions Tracked](https://img.shields.io/badge/Extensions%20Tracked-524-blue)](./reports/latest.md)
-[![Last Updated](https://img.shields.io/badge/Last%20Updated-2026-12-24%2013:54:43%20UTC-lightgrey)](./reports/latest.md)
+[![Last Updated](https://img.shields.io/badge/Last%20Updated-2026-12-25%2013:43:19%20UTC-lightgrey)](./reports/latest.md)
 
 ### Quick Summary
 
@@ -21,8 +21,8 @@ Automated monitoring of DuckDB's extension ecosystem, tracking core and communit
 | **Total Extensions** | 524 | +9 🔼 |
 | **Core Extensions** | 28 | Changed |
 | **Community Extensions** | 496 | +9 🔼 |
-| **Recently Active** (≤ 30 days) | 246 (46.9%) | +20 🔼 |
-| **Very Active** (≤ 7 days) | 138 (26.3%) | — |
+| **Recently Active** (≤ 30 days) | 237 (45.2%) | +20 🔼 |
+| **Very Active** (≤ 7 days) | 142 (27.1%) | — |
 
 *Changes since previous analysis*
 
